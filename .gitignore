@@ -1,0 +1,15 @@
+# Virtual environment & Python cache
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large model weights & raw Kaggle data (hosted on Modal / Kaggle)
+disaster_distilbert_preset/
+#nlp-getting-started/
+*.zip
+*.h5
+*.keras
+
+# Local Streamlit secrets
+.streamlit/secrets.toml

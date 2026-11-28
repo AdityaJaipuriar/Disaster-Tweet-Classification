@@ -1,0 +1,9 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+tensorflow-cpu>=2.16.1
+keras>=3.0.0
+keras-nlp>=0.14.0
+contractions>=0.1.73
+langdetect>=1.0.9
+pydantic>=2.7.0
+tokenizers>=0.19.0
